@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

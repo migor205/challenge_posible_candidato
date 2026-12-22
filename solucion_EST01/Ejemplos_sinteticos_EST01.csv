@@ -1,0 +1,601 @@
+﻿ejemplo_id,criterio,estado,texto,grupo,particion
+SINT-0596,insulina,sin_info,Hay versiones discordantes sobre si continúa con la insulinoterapia.,insulina_sin_info_20,entrenamiento
+SINT-0041,embarazo,cumple,El equipo obstétrico confirma la gestación actual.,embarazo_cumple_09,entrenamiento
+SINT-0383,insulina,cumple,Evaluación clínica: recibe insulina basal y niega uso de insulina rápida.,insulina_cumple_17,entrenamiento
+SINT-0131,embarazo,no_cumple,El resultado actualizado del test de embarazo es negativo.,embarazo_no_cumple_07,validacion
+SINT-0511,insulina,sin_info,Existe una receta de insulina glargina sin confirmación de uso.,insulina_sin_info_03,entrenamiento
+SINT-0389,insulina,cumple,Control de seguimiento: suspendió la metformina y sigue usando insulina.,insulina_cumple_18,entrenamiento
+SINT-0413,insulina,no_cumple,Registro clínico: sin insulinoterapia en el esquema vigente.,insulina_no_cumple_03,entrenamiento
+SINT-0372,insulina,cumple,Historia actual: niega haber suspendido la insulina y confirma que la sigue usando.,insulina_cumple_15,entrenamiento
+SINT-0549,insulina,sin_info,Control de seguimiento: el paciente no recuerda si su tratamiento incluye insulina.,insulina_sin_info_10,validacion
+SINT-0439,insulina,no_cumple,Evolución: la revisión de medicamentos confirma ausencia de insulina.,insulina_no_cumple_08,entrenamiento
+SINT-0140,embarazo,no_cumple,Anamnesis: se revisó el estudio y se descartó gestación en curso.,embarazo_no_cumple_08,entrenamiento
+SINT-0132,embarazo,no_cumple,Revisión de antecedentes: el resultado actualizado del test de embarazo es negativo.,embarazo_no_cumple_07,validacion
+SINT-0030,embarazo,cumple,Control de seguimiento: refiere estar embarazada y mantiene controles prenatales.,embarazo_cumple_06,entrenamiento
+SINT-0408,insulina,no_cumple,Evaluación clínica: el paciente confirma que no recibe insulina.,insulina_no_cumple_02,entrenamiento
+SINT-0089,embarazo,cumple,Consulta de rutina: se descartó una falsa alarma y se confirmó la gestación actual.,embarazo_cumple_18,entrenamiento
+SINT-0487,insulina,no_cumple,Control de seguimiento: antes se aplicaba insulina pero actualmente no usa ninguna.,insulina_no_cumple_18,entrenamiento
+SINT-0091,embarazo,cumple,Se revisa el informe que confirma que sigue embarazada.,embarazo_cumple_19,entrenamiento
+SINT-0309,insulina,cumple,Control de seguimiento: recibe insulina basal como parte del tratamiento vigente.,insulina_cumple_02,entrenamiento
+SINT-0498,insulina,no_cumple,Consulta ambulatoria: no usa insulina basal ni rápida ni otra presentación de insulina.,insulina_no_cumple_20,validacion
+SINT-0530,insulina,sin_info,Historia actual: no se pudo verificar el uso actual de insulina.,insulina_sin_info_06,validacion
+SINT-0045,embarazo,cumple,Seguimiento: el equipo obstétrico confirma la gestación actual.,embarazo_cumple_09,entrenamiento
+SINT-0255,embarazo,sin_info,Evaluación clínica: su sobrina está embarazada.,embarazo_sin_info_11,entrenamiento
+SINT-0580,insulina,sin_info,Anamnesis: se entregó material educativo sobre insulina.,insulina_sin_info_16,entrenamiento
+SINT-0070,embarazo,cumple,Revisión de antecedentes: la ausencia de síntomas no cambia el diagnóstico confirmado de embarazo.,embarazo_cumple_14,entrenamiento
+SINT-0296,embarazo,sin_info,Se desconoce si la gestación consignada en el informe anterior continúa.,embarazo_sin_info_20,entrenamiento
+SINT-0094,embarazo,cumple,Anamnesis: se revisa el informe que confirma que sigue embarazada.,embarazo_cumple_19,entrenamiento
+SINT-0353,insulina,cumple,Revisión de antecedentes: retomó la insulina y continúa usándola.,insulina_cumple_11,entrenamiento
+SINT-0044,embarazo,cumple,Revisión de antecedentes: el equipo obstétrico confirma la gestación actual.,embarazo_cumple_09,entrenamiento
+SINT-0536,insulina,sin_info,No se preguntó por uso de insulina.,insulina_sin_info_08,entrenamiento
+SINT-0377,insulina,cumple,Consulta ambulatoria: se planteó retirar la insulina pero todavía la utiliza.,insulina_cumple_16,entrenamiento
+SINT-0276,embarazo,sin_info,Está planificando un embarazo para el próximo año.,embarazo_sin_info_16,entrenamiento
+SINT-0342,insulina,cumple,Revisión de antecedentes: refiere que sigue con insulina NPH.,insulina_cumple_09,validacion
+SINT-0329,insulina,cumple,Control de hoy: la medicación en uso incluye insulina basal.,insulina_cumple_06,validacion
+SINT-0537,insulina,sin_info,Control de hoy: no se preguntó por uso de insulina.,insulina_sin_info_08,entrenamiento
+SINT-0244,embarazo,sin_info,Historia actual: no se preguntó por embarazo en la consulta.,embarazo_sin_info_09,entrenamiento
+SINT-0598,insulina,sin_info,Revisión de antecedentes: hay versiones discordantes sobre si continúa con la insulinoterapia.,insulina_sin_info_20,entrenamiento
+SINT-0186,embarazo,no_cumple,No está embarazada pese al retraso referido.,embarazo_no_cumple_18,entrenamiento
+SINT-0589,insulina,sin_info,Anamnesis: la insulina figura como posible opción si cambia el tratamiento.,insulina_sin_info_18,entrenamiento
+SINT-0285,embarazo,sin_info,Registro clínico: se conversó sobre un eventual embarazo futuro.,embarazo_sin_info_17,entrenamiento
+SINT-0192,embarazo,no_cumple,Seguimiento: se descartó un nuevo embarazo tras el parto previo.,embarazo_no_cumple_19,entrenamiento
+SINT-0170,embarazo,no_cumple,Anamnesis: su hermana está embarazada y la paciente niega embarazo propio.,embarazo_no_cumple_14,validacion
+SINT-0419,insulina,no_cumple,Seguimiento: se verificó que no usa ninguna insulina.,insulina_no_cumple_04,entrenamiento
+SINT-0399,insulina,cumple,Seguimiento: el paciente y su familiar confirman el uso actual de insulina.,insulina_cumple_20,entrenamiento
+SINT-0162,embarazo,no_cumple,Consulta ambulatoria: desea un embarazo futuro pero actualmente no está embarazada.,embarazo_no_cumple_13,entrenamiento
+SINT-0008,embarazo,cumple,Registro clínico: cursa la semana 17 de gestación.,embarazo_cumple_02,entrenamiento
+SINT-0019,embarazo,cumple,Control de hoy: el informe obstétrico documenta embarazo en curso de 23 semanas.,embarazo_cumple_04,entrenamiento
+SINT-0233,embarazo,sin_info,Consulta ambulatoria: la paciente no sabe si está embarazada.,embarazo_sin_info_07,entrenamiento
+SINT-0155,embarazo,no_cumple,Consulta de rutina: embarazo previo finalizado y ausencia de gestación actual confirmada.,embarazo_no_cumple_11,validacion
+SINT-0165,embarazo,no_cumple,Evaluación clínica: desea un embarazo futuro pero actualmente no está embarazada.,embarazo_no_cumple_13,entrenamiento
+SINT-0427,insulina,no_cumple,Evolución: nunca ha utilizado insulina.,insulina_no_cumple_06,validacion
+SINT-0315,insulina,cumple,Registro clínico: se administra insulina degludec en su domicilio.,insulina_cumple_03,entrenamiento
+SINT-0189,embarazo,no_cumple,Seguimiento: no está embarazada pese al retraso referido.,embarazo_no_cumple_18,entrenamiento
+SINT-0057,embarazo,cumple,Historia actual: niega molestias y confirma embarazo actual.,embarazo_cumple_12,entrenamiento
+SINT-0235,embarazo,sin_info,Control de seguimiento: la paciente no sabe si está embarazada.,embarazo_sin_info_07,entrenamiento
+SINT-0496,insulina,no_cumple,No usa insulina basal ni rápida ni otra presentación de insulina.,insulina_no_cumple_20,validacion
+SINT-0047,embarazo,cumple,Control de hoy: consta embarazo activo en el registro de hoy.,embarazo_cumple_10,entrenamiento
+SINT-0554,insulina,sin_info,Evaluación clínica: su hija utiliza insulina basal.,insulina_sin_info_11,validacion
+SINT-0135,embarazo,no_cumple,Anamnesis: el resultado actualizado del test de embarazo es negativo.,embarazo_no_cumple_07,validacion
+SINT-0450,insulina,no_cumple,Seguimiento: el paciente refiere que sigue sin utilizar insulina.,insulina_no_cumple_10,entrenamiento
+SINT-0375,insulina,cumple,Evaluación clínica: niega haber suspendido la insulina y confirma que la sigue usando.,insulina_cumple_15,entrenamiento
+SINT-0137,embarazo,no_cumple,Evaluación clínica: se revisó el estudio y se descartó gestación en curso.,embarazo_no_cumple_08,entrenamiento
+SINT-0313,insulina,cumple,Control de seguimiento: se administra insulina lispro en su domicilio.,insulina_cumple_03,entrenamiento
+SINT-0558,insulina,sin_info,Consulta ambulatoria: el paciente ayuda a su prima a administrarse insulina.,insulina_sin_info_12,entrenamiento
+SINT-0436,insulina,no_cumple,La revisión de medicamentos confirma ausencia de insulina.,insulina_no_cumple_08,entrenamiento
+SINT-0073,embarazo,cumple,Revisión de antecedentes: sin antecedentes de pérdidas y con embarazo actual confirmado.,embarazo_cumple_15,entrenamiento
+SINT-0457,insulina,no_cumple,Evolución: usó insulina durante un ingreso previo y ahora no la recibe.,insulina_no_cumple_12,entrenamiento
+SINT-0227,embarazo,sin_info,Evaluación clínica: no consta el estado de embarazo actual.,embarazo_sin_info_06,validacion
+SINT-0050,embarazo,cumple,Anamnesis: consta embarazo activo en el registro de hoy.,embarazo_cumple_10,entrenamiento
+SINT-0147,embarazo,no_cumple,Control de seguimiento: sin embarazo actual según la revisión obstétrica.,embarazo_no_cumple_10,entrenamiento
+SINT-0401,insulina,no_cumple,Niega utilizar insulina en la actualidad.,insulina_no_cumple_01,entrenamiento
+SINT-0421,insulina,no_cumple,La medicación actual no incluye insulina.,insulina_no_cumple_05,entrenamiento
+SINT-0060,embarazo,cumple,Revisión de antecedentes: niega molestias y confirma embarazo actual.,embarazo_cumple_12,entrenamiento
+SINT-0360,insulina,cumple,Consulta ambulatoria: antes solo tomaba metformina y ahora también usa insulina.,insulina_cumple_12,entrenamiento
+SINT-0195,embarazo,no_cumple,Historia actual: se descartó un nuevo embarazo tras el parto previo.,embarazo_no_cumple_19,entrenamiento
+SINT-0048,embarazo,cumple,Consulta ambulatoria: consta embarazo activo en el registro de hoy.,embarazo_cumple_10,entrenamiento
+SINT-0011,embarazo,cumple,Paciente embarazada de 9 semanas en seguimiento.,embarazo_cumple_03,entrenamiento
+SINT-0221,embarazo,sin_info,Posible embarazo aún en estudio.,embarazo_sin_info_05,entrenamiento
+SINT-0293,embarazo,sin_info,Registro clínico: hay informes contradictorios sobre la existencia de embarazo actual.,embarazo_sin_info_19,entrenamiento
+SINT-0126,embarazo,no_cumple,Prueba de embarazo negativa en el control de hoy.,embarazo_no_cumple_06,entrenamiento
+SINT-0396,insulina,cumple,El paciente y su familiar confirman el uso actual de insulina.,insulina_cumple_20,entrenamiento
+SINT-0414,insulina,no_cumple,Historia actual: sin insulinoterapia en el esquema vigente.,insulina_no_cumple_03,entrenamiento
+SINT-0367,insulina,cumple,Control de seguimiento: sin problemas con la insulina que utiliza a diario.,insulina_cumple_14,entrenamiento
+SINT-0443,insulina,no_cumple,Control de hoy: actualmente utiliza solo fármacos orales y niega uso de insulina.,insulina_no_cumple_09,entrenamiento
+SINT-0153,embarazo,no_cumple,Seguimiento: embarazo previo finalizado y ausencia de gestación actual confirmada.,embarazo_no_cumple_11,validacion
+SINT-0325,insulina,cumple,Historia actual: mantiene el tratamiento con insulina degludec sin interrupciones.,insulina_cumple_05,entrenamiento
+SINT-0568,insulina,sin_info,Registro clínico: se registró uso de insulina hace 4 años sin datos actuales.,insulina_sin_info_14,entrenamiento
+SINT-0109,embarazo,no_cumple,Consulta de rutina: se descarta embarazo en la evaluación de hoy.,embarazo_no_cumple_02,entrenamiento
+SINT-0550,insulina,sin_info,Control de hoy: el paciente no recuerda si su tratamiento incluye insulina.,insulina_sin_info_10,validacion
+SINT-0172,embarazo,no_cumple,Seguimiento: se corrigió el registro y se confirmó que no cursa embarazo.,embarazo_no_cumple_15,entrenamiento
+SINT-0282,embarazo,sin_info,Control de seguimiento: se conversó sobre un eventual embarazo futuro.,embarazo_sin_info_17,entrenamiento
+SINT-0225,embarazo,sin_info,Registro clínico: posible embarazo aún en estudio.,embarazo_sin_info_05,entrenamiento
+SINT-0021,embarazo,cumple,Gestación única de 9 semanas con controles vigentes.,embarazo_cumple_05,validacion
+SINT-0594,insulina,sin_info,Evaluación clínica: una fuente indica uso de insulina y otra lo niega sin aclaración posterior.,insulina_sin_info_19,entrenamiento
+SINT-0079,embarazo,cumple,Entrevista clínica: tras una prueba inicial dudosa se confirmó el embarazo en curso.,embarazo_cumple_16,entrenamiento
+SINT-0245,embarazo,sin_info,Registro clínico: no se preguntó por embarazo en la consulta.,embarazo_sin_info_09,entrenamiento
+SINT-0505,insulina,sin_info,Control de hoy: se evalúa iniciar insulina degludec en un próximo control.,insulina_sin_info_01,entrenamiento
+SINT-0215,embarazo,sin_info,Entrevista clínica: no se ha podido confirmar ni descartar la gestación.,embarazo_sin_info_03,validacion
+SINT-0501,insulina,sin_info,Se evalúa iniciar insulina glargina en un próximo control.,insulina_sin_info_01,entrenamiento
+SINT-0545,insulina,sin_info,Control de hoy: uso de insulina pendiente de conciliación.,insulina_sin_info_09,entrenamiento
+SINT-0429,insulina,no_cumple,Consulta ambulatoria: nunca ha utilizado insulina.,insulina_no_cumple_06,validacion
+SINT-0198,embarazo,no_cumple,Registro clínico: la paciente aclara que el embarazo corresponde a una familiar y niega estar embarazada.,embarazo_no_cumple_20,validacion
+SINT-0407,insulina,no_cumple,Consulta ambulatoria: el paciente confirma que no recibe insulina.,insulina_no_cumple_02,entrenamiento
+SINT-0113,embarazo,no_cumple,Entrevista clínica: no cursa una gestación en este momento.,embarazo_no_cumple_03,entrenamiento
+SINT-0351,insulina,cumple,Retomó la insulina y continúa usándola.,insulina_cumple_11,entrenamiento
+SINT-0339,insulina,cumple,Historia actual: se confirma uso habitual de insulina basal.,insulina_cumple_08,entrenamiento
+SINT-0305,insulina,cumple,Historia actual: usa insulina degludec todos los días.,insulina_cumple_01,entrenamiento
+SINT-0130,embarazo,no_cumple,Evolución: prueba de embarazo negativa en el control de hoy.,embarazo_no_cumple_06,entrenamiento
+SINT-0510,insulina,sin_info,Anamnesis: se discutió la posibilidad de indicar insulina degludec.,insulina_sin_info_02,entrenamiento
+SINT-0197,embarazo,no_cumple,Revisión de antecedentes: la paciente aclara que el embarazo corresponde a una familiar y niega estar embarazada.,embarazo_no_cumple_20,validacion
+SINT-0095,embarazo,cumple,Evolución: se revisa el informe que confirma que sigue embarazada.,embarazo_cumple_19,entrenamiento
+SINT-0268,embarazo,sin_info,Historia actual: antecedente de embarazo hace 4 años sin actualización posterior.,embarazo_sin_info_14,entrenamiento
+SINT-0200,embarazo,no_cumple,Evolución: la paciente aclara que el embarazo corresponde a una familiar y niega estar embarazada.,embarazo_no_cumple_20,validacion
+SINT-0303,insulina,cumple,Anamnesis: usa insulina lispro todos los días.,insulina_cumple_01,entrenamiento
+SINT-0492,insulina,no_cumple,Entrevista clínica: se descartó iniciar insulina y continúa sin utilizarla.,insulina_no_cumple_19,validacion
+SINT-0152,embarazo,no_cumple,Entrevista clínica: embarazo previo finalizado y ausencia de gestación actual confirmada.,embarazo_no_cumple_11,validacion
+SINT-0261,embarazo,sin_info,Acompaña a su hermana embarazada.,embarazo_sin_info_13,entrenamiento
+SINT-0306,insulina,cumple,Recibe insulina glargina como parte del tratamiento vigente.,insulina_cumple_02,entrenamiento
+SINT-0406,insulina,no_cumple,El paciente confirma que no recibe insulina.,insulina_no_cumple_02,entrenamiento
+SINT-0415,insulina,no_cumple,Evolución: sin insulinoterapia en el esquema vigente.,insulina_no_cumple_03,entrenamiento
+SINT-0144,embarazo,no_cumple,Evaluación clínica: la evaluación concluye que no hay embarazo vigente.,embarazo_no_cumple_09,entrenamiento
+SINT-0149,embarazo,no_cumple,Evaluación clínica: sin embarazo actual según la revisión obstétrica.,embarazo_no_cumple_10,entrenamiento
+SINT-0334,insulina,cumple,Seguimiento: continúa aplicándose insulina basal según lo registrado hoy.,insulina_cumple_07,entrenamiento
+SINT-0108,embarazo,no_cumple,Seguimiento: se descarta embarazo en la evaluación de hoy.,embarazo_no_cumple_02,entrenamiento
+SINT-0552,insulina,sin_info,Consulta de rutina: su madre utiliza insulina NPH.,insulina_sin_info_11,validacion
+SINT-0115,embarazo,no_cumple,Anamnesis: no cursa una gestación en este momento.,embarazo_no_cumple_03,entrenamiento
+SINT-0494,insulina,no_cumple,Historia actual: se descartó iniciar insulina y continúa sin utilizarla.,insulina_no_cumple_19,validacion
+SINT-0129,embarazo,no_cumple,Control de seguimiento: prueba de embarazo negativa en el control de hoy.,embarazo_no_cumple_06,entrenamiento
+SINT-0299,embarazo,sin_info,Entrevista clínica: se desconoce si la gestación consignada en el informe anterior continúa.,embarazo_sin_info_20,entrenamiento
+SINT-0260,embarazo,sin_info,Anamnesis: consulta por el embarazo de su sobrina.,embarazo_sin_info_12,validacion
+SINT-0146,embarazo,no_cumple,Sin embarazo actual según la revisión obstétrica.,embarazo_no_cumple_10,entrenamiento
+SINT-0574,insulina,sin_info,Consulta de rutina: recibió insulina en un ingreso anterior y falta la lista de alta.,insulina_sin_info_15,entrenamiento
+SINT-0039,embarazo,cumple,Historia actual: la paciente confirma que está embarazada.,embarazo_cumple_08,entrenamiento
+SINT-0040,embarazo,cumple,Anamnesis: la paciente confirma que está embarazada.,embarazo_cumple_08,entrenamiento
+SINT-0160,embarazo,no_cumple,Consulta ambulatoria: tuvo un embarazo hace años y hoy niega estar embarazada.,embarazo_no_cumple_12,entrenamiento
+SINT-0024,embarazo,cumple,Consulta de rutina: gestación única de 23 semanas con controles vigentes.,embarazo_cumple_05,validacion
+SINT-0319,insulina,cumple,Registro clínico: el paciente confirma que utiliza insulina basal.,insulina_cumple_04,entrenamiento
+SINT-0304,insulina,cumple,Seguimiento: usa insulina basal todos los días.,insulina_cumple_01,entrenamiento
+SINT-0105,embarazo,no_cumple,Control de hoy: la paciente niega estar embarazada en la actualidad.,embarazo_no_cumple_01,entrenamiento
+SINT-0083,embarazo,cumple,Control de hoy: antecedente de embarazo previo y nueva gestación confirmada.,embarazo_cumple_17,entrenamiento
+SINT-0228,embarazo,sin_info,Revisión de antecedentes: no consta el estado de embarazo actual.,embarazo_sin_info_06,validacion
+SINT-0054,embarazo,cumple,Evaluación clínica: sin complicaciones durante el embarazo en curso.,embarazo_cumple_11,validacion
+SINT-0196,embarazo,no_cumple,La paciente aclara que el embarazo corresponde a una familiar y niega estar embarazada.,embarazo_no_cumple_20,validacion
+SINT-0426,insulina,no_cumple,Nunca ha utilizado insulina.,insulina_no_cumple_06,validacion
+SINT-0274,embarazo,sin_info,Evaluación clínica: el último test de embarazo se realizó hace 5 años.,embarazo_sin_info_15,entrenamiento
+SINT-0252,embarazo,sin_info,Control de hoy: su madre está embarazada.,embarazo_sin_info_11,entrenamiento
+SINT-0259,embarazo,sin_info,Historia actual: consulta por el embarazo de su hija.,embarazo_sin_info_12,validacion
+SINT-0499,insulina,no_cumple,Consulta de rutina: no usa insulina basal ni rápida ni otra presentación de insulina.,insulina_no_cumple_20,validacion
+SINT-0526,insulina,sin_info,No se pudo verificar el uso actual de insulina.,insulina_sin_info_06,validacion
+SINT-0571,insulina,sin_info,Recibió insulina en un ingreso anterior y falta la lista de alta.,insulina_sin_info_15,entrenamiento
+SINT-0317,insulina,cumple,Revisión de antecedentes: el paciente confirma que utiliza insulina NPH.,insulina_cumple_04,entrenamiento
+SINT-0482,insulina,no_cumple,Historia actual: la insulina es de su madre y el paciente niega utilizarla.,insulina_no_cumple_17,entrenamiento
+SINT-0026,embarazo,cumple,Refiere estar embarazada y mantiene controles prenatales.,embarazo_cumple_06,entrenamiento
+SINT-0312,insulina,cumple,Anamnesis: se administra insulina NPH en su domicilio.,insulina_cumple_03,entrenamiento
+SINT-0534,insulina,sin_info,Anamnesis: el campo de insulinoterapia no tiene datos.,insulina_sin_info_07,entrenamiento
+SINT-0466,insulina,no_cumple,La insulina aparece por error en la ficha y el paciente confirma que no la usa.,insulina_no_cumple_14,entrenamiento
+SINT-0587,insulina,sin_info,Evolución: la insulina figura como posible opción si cambia el tratamiento.,insulina_sin_info_18,entrenamiento
+SINT-0267,embarazo,sin_info,Anamnesis: antecedente de embarazo hace 3 años sin actualización posterior.,embarazo_sin_info_14,entrenamiento
+SINT-0502,insulina,sin_info,Seguimiento: se evalúa iniciar insulina NPH en un próximo control.,insulina_sin_info_01,entrenamiento
+SINT-0254,embarazo,sin_info,Seguimiento: su hija está embarazada.,embarazo_sin_info_11,entrenamiento
+SINT-0484,insulina,no_cumple,Entrevista clínica: la insulina es de su hija y el paciente niega utilizarla.,insulina_no_cumple_17,entrenamiento
+SINT-0595,insulina,sin_info,Control de seguimiento: una fuente indica uso de insulina y otra lo niega sin aclaración posterior.,insulina_sin_info_19,entrenamiento
+SINT-0503,insulina,sin_info,Historia actual: se evalúa iniciar insulina lispro en un próximo control.,insulina_sin_info_01,entrenamiento
+SINT-0118,embarazo,no_cumple,Control de hoy: el informe obstétrico descarta embarazo actual.,embarazo_no_cumple_04,entrenamiento
+SINT-0411,insulina,no_cumple,Sin insulinoterapia en el esquema vigente.,insulina_no_cumple_03,entrenamiento
+SINT-0562,insulina,sin_info,Seguimiento: refiere antecedentes de insulinoterapia en su madre.,insulina_sin_info_13,validacion
+SINT-0378,insulina,cumple,Registro clínico: se planteó retirar la insulina pero todavía la utiliza.,insulina_cumple_16,entrenamiento
+SINT-0258,embarazo,sin_info,Evolución: consulta por el embarazo de su prima.,embarazo_sin_info_12,validacion
+SINT-0291,embarazo,sin_info,Hay informes contradictorios sobre la existencia de embarazo actual.,embarazo_sin_info_19,entrenamiento
+SINT-0082,embarazo,cumple,Registro clínico: antecedente de embarazo previo y nueva gestación confirmada.,embarazo_cumple_17,entrenamiento
+SINT-0320,insulina,cumple,Historia actual: el paciente confirma que utiliza insulina degludec.,insulina_cumple_04,entrenamiento
+SINT-0183,embarazo,no_cumple,Evaluación clínica: el test anterior era dudoso y hoy se descartó la gestación.,embarazo_no_cumple_17,entrenamiento
+SINT-0279,embarazo,sin_info,Consulta de rutina: está planificando un embarazo para el próximo año.,embarazo_sin_info_16,entrenamiento
+SINT-0074,embarazo,cumple,Entrevista clínica: sin antecedentes de pérdidas y con embarazo actual confirmado.,embarazo_cumple_15,entrenamiento
+SINT-0423,insulina,no_cumple,Consulta ambulatoria: la medicación actual no incluye insulina.,insulina_no_cumple_05,entrenamiento
+SINT-0027,embarazo,cumple,Control de hoy: refiere estar embarazada y mantiene controles prenatales.,embarazo_cumple_06,entrenamiento
+SINT-0107,embarazo,no_cumple,Entrevista clínica: se descarta embarazo en la evaluación de hoy.,embarazo_no_cumple_02,entrenamiento
+SINT-0088,embarazo,cumple,Control de hoy: se descartó una falsa alarma y se confirmó la gestación actual.,embarazo_cumple_18,entrenamiento
+SINT-0016,embarazo,cumple,El informe obstétrico documenta embarazo en curso de 9 semanas.,embarazo_cumple_04,entrenamiento
+SINT-0191,embarazo,no_cumple,Se descartó un nuevo embarazo tras el parto previo.,embarazo_no_cumple_19,entrenamiento
+SINT-0232,embarazo,sin_info,Evaluación clínica: la paciente no sabe si está embarazada.,embarazo_sin_info_07,entrenamiento
+SINT-0573,insulina,sin_info,Registro clínico: recibió insulina en un ingreso anterior y falta la lista de alta.,insulina_sin_info_15,entrenamiento
+SINT-0064,embarazo,cumple,Anamnesis: no refiere sangrado durante la gestación en curso.,embarazo_cumple_13,validacion
+SINT-0391,insulina,cumple,Tras un periodo sin insulina volvió a usarla y la mantiene actualmente.,insulina_cumple_19,entrenamiento
+SINT-0409,insulina,no_cumple,Consulta de rutina: el paciente confirma que no recibe insulina.,insulina_no_cumple_02,entrenamiento
+SINT-0116,embarazo,no_cumple,El informe obstétrico descarta embarazo actual.,embarazo_no_cumple_04,entrenamiento
+SINT-0417,insulina,no_cumple,Evaluación clínica: se verificó que no usa ninguna insulina.,insulina_no_cumple_04,entrenamiento
+SINT-0018,embarazo,cumple,Anamnesis: el informe obstétrico documenta embarazo en curso de 17 semanas.,embarazo_cumple_04,entrenamiento
+SINT-0507,insulina,sin_info,Control de hoy: se discutió la posibilidad de indicar insulina NPH.,insulina_sin_info_02,entrenamiento
+SINT-0385,insulina,cumple,Historia actual: recibe insulina basal y niega uso de insulina rápida.,insulina_cumple_17,entrenamiento
+SINT-0475,insulina,no_cumple,Consulta ambulatoria: se propuso iniciar insulina pero aún no la ha utilizado.,insulina_no_cumple_15,entrenamiento
+SINT-0368,insulina,cumple,Anamnesis: sin problemas con la insulina que utiliza a diario.,insulina_cumple_14,entrenamiento
+SINT-0084,embarazo,cumple,Consulta de rutina: antecedente de embarazo previo y nueva gestación confirmada.,embarazo_cumple_17,entrenamiento
+SINT-0216,embarazo,sin_info,Prueba de embarazo con resultado indeterminado.,embarazo_sin_info_04,entrenamiento
+SINT-0386,insulina,cumple,Suspendió la metformina y sigue usando insulina.,insulina_cumple_18,entrenamiento
+SINT-0535,insulina,sin_info,Registro clínico: el campo de insulinoterapia no tiene datos.,insulina_sin_info_07,entrenamiento
+SINT-0332,insulina,cumple,Consulta de rutina: continúa aplicándose insulina NPH según lo registrado hoy.,insulina_cumple_07,entrenamiento
+SINT-0271,embarazo,sin_info,El último test de embarazo se realizó hace 2 años.,embarazo_sin_info_15,entrenamiento
+SINT-0136,embarazo,no_cumple,Se revisó el estudio y se descartó gestación en curso.,embarazo_no_cumple_08,entrenamiento
+SINT-0078,embarazo,cumple,Consulta de rutina: tras una prueba inicial dudosa se confirmó el embarazo en curso.,embarazo_cumple_16,entrenamiento
+SINT-0566,insulina,sin_info,Se registró uso de insulina hace 2 años sin datos actuales.,insulina_sin_info_14,entrenamiento
+SINT-0157,embarazo,no_cumple,Evolución: tuvo un embarazo hace años y hoy niega estar embarazada.,embarazo_no_cumple_12,entrenamiento
+SINT-0584,insulina,sin_info,Evolución: pregunta cómo se almacena la insulina.,insulina_sin_info_17,entrenamiento
+SINT-0226,embarazo,sin_info,No consta el estado de embarazo actual.,embarazo_sin_info_06,validacion
+SINT-0548,insulina,sin_info,Consulta ambulatoria: el paciente no recuerda si su tratamiento incluye insulina.,insulina_sin_info_10,validacion
+SINT-0138,embarazo,no_cumple,Historia actual: se revisó el estudio y se descartó gestación en curso.,embarazo_no_cumple_08,entrenamiento
+SINT-0283,embarazo,sin_info,Revisión de antecedentes: se conversó sobre un eventual embarazo futuro.,embarazo_sin_info_17,entrenamiento
+SINT-0209,embarazo,sin_info,Evaluación clínica: se solicita test de embarazo por retraso menstrual.,embarazo_sin_info_02,entrenamiento
+SINT-0542,insulina,sin_info,Historia actual: uso de insulina pendiente de conciliación.,insulina_sin_info_09,entrenamiento
+SINT-0365,insulina,cumple,Evaluación clínica: la insulinoterapia se inició hace 6 años y se mantiene.,insulina_cumple_13,validacion
+SINT-0182,embarazo,no_cumple,Control de seguimiento: el test anterior era dudoso y hoy se descartó la gestación.,embarazo_no_cumple_17,entrenamiento
+SINT-0167,embarazo,no_cumple,Historia actual: su hermana está embarazada y la paciente niega embarazo propio.,embarazo_no_cumple_14,validacion
+SINT-0123,embarazo,no_cumple,Registro clínico: confirma que actualmente no está embarazada.,embarazo_no_cumple_05,entrenamiento
+SINT-0036,embarazo,cumple,La paciente confirma que está embarazada.,embarazo_cumple_08,entrenamiento
+SINT-0384,insulina,cumple,Control de seguimiento: recibe insulina basal y niega uso de insulina rápida.,insulina_cumple_17,entrenamiento
+SINT-0366,insulina,cumple,Sin problemas con la insulina que utiliza a diario.,insulina_cumple_14,entrenamiento
+SINT-0460,insulina,no_cumple,Anamnesis: usó insulina durante un ingreso previo y ahora no la recibe.,insulina_no_cumple_12,entrenamiento
+SINT-0394,insulina,cumple,Seguimiento: tras un periodo sin insulina volvió a usarla y la mantiene actualmente.,insulina_cumple_19,entrenamiento
+SINT-0188,embarazo,no_cumple,Evaluación clínica: no está embarazada pese al retraso referido.,embarazo_no_cumple_18,entrenamiento
+SINT-0017,embarazo,cumple,Seguimiento: el informe obstétrico documenta embarazo en curso de 12 semanas.,embarazo_cumple_04,entrenamiento
+SINT-0295,embarazo,sin_info,Entrevista clínica: hay informes contradictorios sobre la existencia de embarazo actual.,embarazo_sin_info_19,entrenamiento
+SINT-0525,insulina,sin_info,Seguimiento: se desconoce si el paciente utiliza insulina degludec.,insulina_sin_info_05,entrenamiento
+SINT-0106,embarazo,no_cumple,Se descarta embarazo en la evaluación de hoy.,embarazo_no_cumple_02,entrenamiento
+SINT-0086,embarazo,cumple,Se descartó una falsa alarma y se confirmó la gestación actual.,embarazo_cumple_18,entrenamiento
+SINT-0134,embarazo,no_cumple,Consulta ambulatoria: el resultado actualizado del test de embarazo es negativo.,embarazo_no_cumple_07,validacion
+SINT-0352,insulina,cumple,Evolución: retomó la insulina y continúa usándola.,insulina_cumple_11,entrenamiento
+SINT-0461,insulina,no_cumple,Finalizó la insulinoterapia temporal y sigue sin insulina.,insulina_no_cumple_13,entrenamiento
+SINT-0410,insulina,no_cumple,Seguimiento: el paciente confirma que no recibe insulina.,insulina_no_cumple_02,entrenamiento
+SINT-0524,insulina,sin_info,Historia actual: se desconoce si el paciente utiliza insulina basal.,insulina_sin_info_05,entrenamiento
+SINT-0449,insulina,no_cumple,Consulta de rutina: el paciente refiere que sigue sin utilizar insulina.,insulina_no_cumple_10,entrenamiento
+SINT-0591,insulina,sin_info,Una fuente indica uso de insulina y otra lo niega sin aclaración posterior.,insulina_sin_info_19,entrenamiento
+SINT-0269,embarazo,sin_info,Evaluación clínica: antecedente de embarazo hace 5 años sin actualización posterior.,embarazo_sin_info_14,entrenamiento
+SINT-0307,insulina,cumple,Anamnesis: recibe insulina NPH como parte del tratamiento vigente.,insulina_cumple_02,entrenamiento
+SINT-0098,embarazo,cumple,Control de hoy: acude embarazada a su control habitual.,embarazo_cumple_20,entrenamiento
+SINT-0437,insulina,no_cumple,Registro clínico: la revisión de medicamentos confirma ausencia de insulina.,insulina_no_cumple_08,entrenamiento
+SINT-0564,insulina,sin_info,Evolución: refiere antecedentes de insulinoterapia en su hija.,insulina_sin_info_13,validacion
+SINT-0335,insulina,cumple,Anamnesis: continúa aplicándose insulina degludec según lo registrado hoy.,insulina_cumple_07,entrenamiento
+SINT-0092,embarazo,cumple,Control de seguimiento: se revisa el informe que confirma que sigue embarazada.,embarazo_cumple_19,entrenamiento
+SINT-0151,embarazo,no_cumple,Embarazo previo finalizado y ausencia de gestación actual confirmada.,embarazo_no_cumple_11,validacion
+SINT-0243,embarazo,sin_info,Evolución: no se preguntó por embarazo en la consulta.,embarazo_sin_info_09,entrenamiento
+SINT-0128,embarazo,no_cumple,Entrevista clínica: prueba de embarazo negativa en el control de hoy.,embarazo_no_cumple_06,entrenamiento
+SINT-0500,insulina,no_cumple,Evolución: no usa insulina basal ni rápida ni otra presentación de insulina.,insulina_no_cumple_20,validacion
+SINT-0390,insulina,cumple,Evaluación clínica: suspendió la metformina y sigue usando insulina.,insulina_cumple_18,entrenamiento
+SINT-0020,embarazo,cumple,Evolución: el informe obstétrico documenta embarazo en curso de 30 semanas.,embarazo_cumple_04,entrenamiento
+SINT-0206,embarazo,sin_info,Se solicita test de embarazo por retraso menstrual.,embarazo_sin_info_02,entrenamiento
+SINT-0493,insulina,no_cumple,Registro clínico: se descartó iniciar insulina y continúa sin utilizarla.,insulina_no_cumple_19,validacion
+SINT-0122,embarazo,no_cumple,Historia actual: confirma que actualmente no está embarazada.,embarazo_no_cumple_05,entrenamiento
+SINT-0240,embarazo,sin_info,Revisión de antecedentes: el campo de gestación quedó sin completar.,embarazo_sin_info_08,entrenamiento
+SINT-0217,embarazo,sin_info,Seguimiento: prueba de embarazo con resultado indeterminado.,embarazo_sin_info_04,entrenamiento
+SINT-0203,embarazo,sin_info,Revisión de antecedentes: pendiente el resultado de la prueba de embarazo.,embarazo_sin_info_01,entrenamiento
+SINT-0473,insulina,no_cumple,Revisión de antecedentes: se propuso iniciar insulina pero aún no la ha utilizado.,insulina_no_cumple_15,entrenamiento
+SINT-0066,embarazo,cumple,La ausencia de síntomas no cambia el diagnóstico confirmado de embarazo.,embarazo_cumple_14,entrenamiento
+SINT-0343,insulina,cumple,Historia actual: refiere que sigue con insulina lispro.,insulina_cumple_09,validacion
+SINT-0250,embarazo,sin_info,Control de hoy: el resultado de la prueba de embarazo es ilegible.,embarazo_sin_info_10,entrenamiento
+SINT-0446,insulina,no_cumple,El paciente refiere que sigue sin utilizar insulina.,insulina_no_cumple_10,entrenamiento
+SINT-0428,insulina,no_cumple,Control de seguimiento: nunca ha utilizado insulina.,insulina_no_cumple_06,validacion
+SINT-0156,embarazo,no_cumple,Tuvo un embarazo hace años y hoy niega estar embarazada.,embarazo_no_cumple_12,entrenamiento
+SINT-0104,embarazo,no_cumple,Registro clínico: la paciente niega estar embarazada en la actualidad.,embarazo_no_cumple_01,entrenamiento
+SINT-0300,embarazo,sin_info,Evaluación clínica: se desconoce si la gestación consignada en el informe anterior continúa.,embarazo_sin_info_20,entrenamiento
+SINT-0110,embarazo,no_cumple,Evolución: se descarta embarazo en la evaluación de hoy.,embarazo_no_cumple_02,entrenamiento
+SINT-0517,insulina,sin_info,Consulta de rutina: el listado antiguo menciona insulina NPH sin informar si continúa.,insulina_sin_info_04,entrenamiento
+SINT-0121,embarazo,no_cumple,Confirma que actualmente no está embarazada.,embarazo_no_cumple_05,entrenamiento
+SINT-0049,embarazo,cumple,Control de seguimiento: consta embarazo activo en el registro de hoy.,embarazo_cumple_10,entrenamiento
+SINT-0357,insulina,cumple,Entrevista clínica: antes solo tomaba metformina y ahora también usa insulina.,insulina_cumple_12,entrenamiento
+SINT-0563,insulina,sin_info,Evaluación clínica: refiere antecedentes de insulinoterapia en su prima.,insulina_sin_info_13,validacion
+SINT-0249,embarazo,sin_info,Revisión de antecedentes: el resultado de la prueba de embarazo es ilegible.,embarazo_sin_info_10,entrenamiento
+SINT-0230,embarazo,sin_info,Historia actual: no consta el estado de embarazo actual.,embarazo_sin_info_06,validacion
+SINT-0032,embarazo,cumple,Evaluación clínica: se verifica que el embarazo sigue en curso.,embarazo_cumple_07,entrenamiento
+SINT-0247,embarazo,sin_info,Seguimiento: el resultado de la prueba de embarazo es ilegible.,embarazo_sin_info_10,entrenamiento
+SINT-0063,embarazo,cumple,Control de seguimiento: no refiere sangrado durante la gestación en curso.,embarazo_cumple_13,validacion
+SINT-0257,embarazo,sin_info,Control de seguimiento: consulta por el embarazo de su madre.,embarazo_sin_info_12,validacion
+SINT-0337,insulina,cumple,Registro clínico: se confirma uso habitual de insulina NPH.,insulina_cumple_08,entrenamiento
+SINT-0345,insulina,cumple,Control de seguimiento: refiere que sigue con insulina degludec.,insulina_cumple_09,validacion
+SINT-0301,insulina,cumple,Usa insulina glargina todos los días.,insulina_cumple_01,entrenamiento
+SINT-0569,insulina,sin_info,Historia actual: se registró uso de insulina hace 5 años sin datos actuales.,insulina_sin_info_14,entrenamiento
+SINT-0229,embarazo,sin_info,Anamnesis: no consta el estado de embarazo actual.,embarazo_sin_info_06,validacion
+SINT-0592,insulina,sin_info,Entrevista clínica: una fuente indica uso de insulina y otra lo niega sin aclaración posterior.,insulina_sin_info_19,entrenamiento
+SINT-0231,embarazo,sin_info,La paciente no sabe si está embarazada.,embarazo_sin_info_07,entrenamiento
+SINT-0456,insulina,no_cumple,Usó insulina durante un ingreso previo y ahora no la recibe.,insulina_no_cumple_12,entrenamiento
+SINT-0442,insulina,no_cumple,Seguimiento: actualmente utiliza solo fármacos orales y niega uso de insulina.,insulina_no_cumple_09,entrenamiento
+SINT-0447,insulina,no_cumple,Consulta ambulatoria: el paciente refiere que sigue sin utilizar insulina.,insulina_no_cumple_10,entrenamiento
+SINT-0065,embarazo,cumple,Evolución: no refiere sangrado durante la gestación en curso.,embarazo_cumple_13,validacion
+SINT-0289,embarazo,sin_info,Evaluación clínica: recibió información sobre controles en caso de embarazo.,embarazo_sin_info_18,validacion
+SINT-0278,embarazo,sin_info,Anamnesis: está planificando un embarazo para el próximo año.,embarazo_sin_info_16,entrenamiento
+SINT-0579,insulina,sin_info,Entrevista clínica: se entregó material educativo sobre insulina.,insulina_sin_info_16,entrenamiento
+SINT-0470,insulina,no_cumple,Evolución: la insulina aparece por error en la ficha y el paciente confirma que no la usa.,insulina_no_cumple_14,entrenamiento
+SINT-0354,insulina,cumple,Seguimiento: retomó la insulina y continúa usándola.,insulina_cumple_11,entrenamiento
+SINT-0067,embarazo,cumple,Control de seguimiento: la ausencia de síntomas no cambia el diagnóstico confirmado de embarazo.,embarazo_cumple_14,entrenamiento
+SINT-0477,insulina,no_cumple,Evaluación clínica: tiene una receta de insulina que nunca comenzó a usar.,insulina_no_cumple_16,entrenamiento
+SINT-0435,insulina,no_cumple,Registro clínico: por ahora no se administra insulina de ningún tipo.,insulina_no_cumple_07,entrenamiento
+SINT-0551,insulina,sin_info,Su hermana utiliza insulina glargina.,insulina_sin_info_11,validacion
+SINT-0486,insulina,no_cumple,Antes se aplicaba insulina pero actualmente no usa ninguna.,insulina_no_cumple_18,entrenamiento
+SINT-0058,embarazo,cumple,Consulta de rutina: niega molestias y confirma embarazo actual.,embarazo_cumple_12,entrenamiento
+SINT-0514,insulina,sin_info,Consulta de rutina: existe una receta de insulina basal sin confirmación de uso.,insulina_sin_info_03,entrenamiento
+SINT-0163,embarazo,no_cumple,Consulta de rutina: desea un embarazo futuro pero actualmente no está embarazada.,embarazo_no_cumple_13,entrenamiento
+SINT-0111,embarazo,no_cumple,No cursa una gestación en este momento.,embarazo_no_cumple_03,entrenamiento
+SINT-0236,embarazo,sin_info,El campo de gestación quedó sin completar.,embarazo_sin_info_08,entrenamiento
+SINT-0266,embarazo,sin_info,Antecedente de embarazo hace 2 años sin actualización posterior.,embarazo_sin_info_14,entrenamiento
+SINT-0035,embarazo,cumple,Registro clínico: se verifica que el embarazo sigue en curso.,embarazo_cumple_07,entrenamiento
+SINT-0286,embarazo,sin_info,Recibió información sobre controles en caso de embarazo.,embarazo_sin_info_18,validacion
+SINT-0081,embarazo,cumple,Antecedente de embarazo previo y nueva gestación confirmada.,embarazo_cumple_17,entrenamiento
+SINT-0572,insulina,sin_info,Anamnesis: recibió insulina en un ingreso anterior y falta la lista de alta.,insulina_sin_info_15,entrenamiento
+SINT-0224,embarazo,sin_info,Evaluación clínica: posible embarazo aún en estudio.,embarazo_sin_info_05,entrenamiento
+SINT-0323,insulina,cumple,Registro clínico: mantiene el tratamiento con insulina lispro sin interrupciones.,insulina_cumple_05,entrenamiento
+SINT-0185,embarazo,no_cumple,Evolución: el test anterior era dudoso y hoy se descartó la gestación.,embarazo_no_cumple_17,entrenamiento
+SINT-0333,insulina,cumple,Revisión de antecedentes: continúa aplicándose insulina lispro según lo registrado hoy.,insulina_cumple_07,entrenamiento
+SINT-0567,insulina,sin_info,Anamnesis: se registró uso de insulina hace 3 años sin datos actuales.,insulina_sin_info_14,entrenamiento
+SINT-0178,embarazo,no_cumple,Consulta ambulatoria: tras la sospecha inicial se descartó el embarazo.,embarazo_no_cumple_16,entrenamiento
+SINT-0575,insulina,sin_info,Control de seguimiento: recibió insulina en un ingreso anterior y falta la lista de alta.,insulina_sin_info_15,entrenamiento
+SINT-0521,insulina,sin_info,Se desconoce si el paciente utiliza insulina glargina.,insulina_sin_info_05,entrenamiento
+SINT-0173,embarazo,no_cumple,Revisión de antecedentes: se corrigió el registro y se confirmó que no cursa embarazo.,embarazo_no_cumple_15,entrenamiento
+SINT-0531,insulina,sin_info,El campo de insulinoterapia no tiene datos.,insulina_sin_info_07,entrenamiento
+SINT-0281,embarazo,sin_info,Se conversó sobre un eventual embarazo futuro.,embarazo_sin_info_17,entrenamiento
+SINT-0099,embarazo,cumple,Consulta ambulatoria: acude embarazada a su control habitual.,embarazo_cumple_20,entrenamiento
+SINT-0075,embarazo,cumple,Anamnesis: sin antecedentes de pérdidas y con embarazo actual confirmado.,embarazo_cumple_15,entrenamiento
+SINT-0213,embarazo,sin_info,Consulta ambulatoria: no se ha podido confirmar ni descartar la gestación.,embarazo_sin_info_03,validacion
+SINT-0297,embarazo,sin_info,Evolución: se desconoce si la gestación consignada en el informe anterior continúa.,embarazo_sin_info_20,entrenamiento
+SINT-0158,embarazo,no_cumple,Evaluación clínica: tuvo un embarazo hace años y hoy niega estar embarazada.,embarazo_no_cumple_12,entrenamiento
+SINT-0403,insulina,no_cumple,Control de hoy: niega utilizar insulina en la actualidad.,insulina_no_cumple_01,entrenamiento
+SINT-0382,insulina,cumple,Control de hoy: recibe insulina basal y niega uso de insulina rápida.,insulina_cumple_17,entrenamiento
+SINT-0556,insulina,sin_info,El paciente ayuda a su hermana a administrarse insulina.,insulina_sin_info_12,entrenamiento
+SINT-0336,insulina,cumple,Se confirma uso habitual de insulina glargina.,insulina_cumple_08,entrenamiento
+SINT-0338,insulina,cumple,Revisión de antecedentes: se confirma uso habitual de insulina lispro.,insulina_cumple_08,entrenamiento
+SINT-0370,insulina,cumple,Entrevista clínica: sin problemas con la insulina que utiliza a diario.,insulina_cumple_14,entrenamiento
+SINT-0004,embarazo,cumple,Consulta de rutina: se confirma embarazo de 23 semanas por ecografía.,embarazo_cumple_01,validacion
+SINT-0117,embarazo,no_cumple,Evolución: el informe obstétrico descarta embarazo actual.,embarazo_no_cumple_04,entrenamiento
+SINT-0393,insulina,cumple,Evaluación clínica: tras un periodo sin insulina volvió a usarla y la mantiene actualmente.,insulina_cumple_19,entrenamiento
+SINT-0241,embarazo,sin_info,No se preguntó por embarazo en la consulta.,embarazo_sin_info_09,entrenamiento
+SINT-0418,insulina,no_cumple,Anamnesis: se verificó que no usa ninguna insulina.,insulina_no_cumple_04,entrenamiento
+SINT-0538,insulina,sin_info,Control de seguimiento: no se preguntó por uso de insulina.,insulina_sin_info_08,entrenamiento
+SINT-0462,insulina,no_cumple,Revisión de antecedentes: finalizó la insulinoterapia temporal y sigue sin insulina.,insulina_no_cumple_13,entrenamiento
+SINT-0009,embarazo,cumple,Revisión de antecedentes: cursa la semana 23 de gestación.,embarazo_cumple_02,entrenamiento
+SINT-0096,embarazo,cumple,Acude embarazada a su control habitual.,embarazo_cumple_20,entrenamiento
+SINT-0398,insulina,cumple,Anamnesis: el paciente y su familiar confirman el uso actual de insulina.,insulina_cumple_20,entrenamiento
+SINT-0256,embarazo,sin_info,Consulta por el embarazo de su hermana.,embarazo_sin_info_12,validacion
+SINT-0430,insulina,no_cumple,Historia actual: nunca ha utilizado insulina.,insulina_no_cumple_06,validacion
+SINT-0355,insulina,cumple,Registro clínico: retomó la insulina y continúa usándola.,insulina_cumple_11,entrenamiento
+SINT-0012,embarazo,cumple,Evaluación clínica: paciente embarazada de 12 semanas en seguimiento.,embarazo_cumple_03,entrenamiento
+SINT-0002,embarazo,cumple,Seguimiento: se confirma embarazo de 12 semanas por ecografía.,embarazo_cumple_01,validacion
+SINT-0022,embarazo,cumple,Revisión de antecedentes: gestación única de 12 semanas con controles vigentes.,embarazo_cumple_05,validacion
+SINT-0175,embarazo,no_cumple,Consulta de rutina: se corrigió el registro y se confirmó que no cursa embarazo.,embarazo_no_cumple_15,entrenamiento
+SINT-0294,embarazo,sin_info,Evolución: hay informes contradictorios sobre la existencia de embarazo actual.,embarazo_sin_info_19,entrenamiento
+SINT-0348,insulina,cumple,Consulta ambulatoria: el registro de administración de hoy confirma el uso de insulina lispro.,insulina_cumple_10,validacion
+SINT-0222,embarazo,sin_info,Seguimiento: posible embarazo aún en estudio.,embarazo_sin_info_05,entrenamiento
+SINT-0125,embarazo,no_cumple,Revisión de antecedentes: confirma que actualmente no está embarazada.,embarazo_no_cumple_05,entrenamiento
+SINT-0290,embarazo,sin_info,Seguimiento: recibió información sobre controles en caso de embarazo.,embarazo_sin_info_18,validacion
+SINT-0523,insulina,sin_info,Revisión de antecedentes: se desconoce si el paciente utiliza insulina lispro.,insulina_sin_info_05,entrenamiento
+SINT-0251,embarazo,sin_info,Su hermana está embarazada.,embarazo_sin_info_11,entrenamiento
+SINT-0053,embarazo,cumple,Historia actual: sin complicaciones durante el embarazo en curso.,embarazo_cumple_11,validacion
+SINT-0581,insulina,sin_info,Pregunta cómo se almacena la insulina.,insulina_sin_info_17,entrenamiento
+SINT-0204,embarazo,sin_info,Seguimiento: pendiente el resultado de la prueba de embarazo.,embarazo_sin_info_01,entrenamiento
+SINT-0420,insulina,no_cumple,Control de hoy: se verificó que no usa ninguna insulina.,insulina_no_cumple_04,entrenamiento
+SINT-0432,insulina,no_cumple,Revisión de antecedentes: por ahora no se administra insulina de ningún tipo.,insulina_no_cumple_07,entrenamiento
+SINT-0380,insulina,cumple,Evaluación clínica: se planteó retirar la insulina pero todavía la utiliza.,insulina_cumple_16,entrenamiento
+SINT-0072,embarazo,cumple,Historia actual: sin antecedentes de pérdidas y con embarazo actual confirmado.,embarazo_cumple_15,entrenamiento
+SINT-0506,insulina,sin_info,Se discutió la posibilidad de indicar insulina glargina.,insulina_sin_info_02,entrenamiento
+SINT-0087,embarazo,cumple,Revisión de antecedentes: se descartó una falsa alarma y se confirmó la gestación actual.,embarazo_cumple_18,entrenamiento
+SINT-0532,insulina,sin_info,Consulta de rutina: el campo de insulinoterapia no tiene datos.,insulina_sin_info_07,entrenamiento
+SINT-0416,insulina,no_cumple,Se verificó que no usa ninguna insulina.,insulina_no_cumple_04,entrenamiento
+SINT-0527,insulina,sin_info,Revisión de antecedentes: no se pudo verificar el uso actual de insulina.,insulina_sin_info_06,validacion
+SINT-0404,insulina,no_cumple,Registro clínico: niega utilizar insulina en la actualidad.,insulina_no_cumple_01,entrenamiento
+SINT-0576,insulina,sin_info,Se entregó material educativo sobre insulina.,insulina_sin_info_16,entrenamiento
+SINT-0544,insulina,sin_info,Anamnesis: uso de insulina pendiente de conciliación.,insulina_sin_info_09,entrenamiento
+SINT-0451,insulina,no_cumple,Suspendió la insulina hace 2 años y no la ha vuelto a usar.,insulina_no_cumple_11,validacion
+SINT-0583,insulina,sin_info,Consulta de rutina: pregunta cómo se almacena la insulina.,insulina_sin_info_17,entrenamiento
+SINT-0371,insulina,cumple,Niega haber suspendido la insulina y confirma que la sigue usando.,insulina_cumple_15,entrenamiento
+SINT-0468,insulina,no_cumple,Entrevista clínica: la insulina aparece por error en la ficha y el paciente confirma que no la usa.,insulina_no_cumple_14,entrenamiento
+SINT-0485,insulina,no_cumple,Consulta de rutina: la insulina es de su sobrina y el paciente niega utilizarla.,insulina_no_cumple_17,entrenamiento
+SINT-0169,embarazo,no_cumple,Seguimiento: su hermana está embarazada y la paciente niega embarazo propio.,embarazo_no_cumple_14,validacion
+SINT-0440,insulina,no_cumple,Evaluación clínica: la revisión de medicamentos confirma ausencia de insulina.,insulina_no_cumple_08,entrenamiento
+SINT-0218,embarazo,sin_info,Evolución: prueba de embarazo con resultado indeterminado.,embarazo_sin_info_04,entrenamiento
+SINT-0349,insulina,cumple,Historia actual: el registro de administración de hoy confirma el uso de insulina basal.,insulina_cumple_10,validacion
+SINT-0346,insulina,cumple,El registro de administración de hoy confirma el uso de insulina glargina.,insulina_cumple_10,validacion
+SINT-0444,insulina,no_cumple,Historia actual: actualmente utiliza solo fármacos orales y niega uso de insulina.,insulina_no_cumple_09,entrenamiento
+SINT-0452,insulina,no_cumple,Anamnesis: suspendió la insulina hace 3 años y no la ha vuelto a usar.,insulina_no_cumple_11,validacion
+SINT-0288,embarazo,sin_info,Revisión de antecedentes: recibió información sobre controles en caso de embarazo.,embarazo_sin_info_18,validacion
+SINT-0154,embarazo,no_cumple,Anamnesis: embarazo previo finalizado y ausencia de gestación actual confirmada.,embarazo_no_cumple_11,validacion
+SINT-0340,insulina,cumple,Control de seguimiento: se confirma uso habitual de insulina degludec.,insulina_cumple_08,entrenamiento
+SINT-0445,insulina,no_cumple,Evolución: actualmente utiliza solo fármacos orales y niega uso de insulina.,insulina_no_cumple_09,entrenamiento
+SINT-0001,embarazo,cumple,Se confirma embarazo de 9 semanas por ecografía.,embarazo_cumple_01,validacion
+SINT-0474,insulina,no_cumple,Control de hoy: se propuso iniciar insulina pero aún no la ha utilizado.,insulina_no_cumple_15,entrenamiento
+SINT-0453,insulina,no_cumple,Registro clínico: suspendió la insulina hace 4 años y no la ha vuelto a usar.,insulina_no_cumple_11,validacion
+SINT-0193,embarazo,no_cumple,Entrevista clínica: se descartó un nuevo embarazo tras el parto previo.,embarazo_no_cumple_19,entrenamiento
+SINT-0265,embarazo,sin_info,Historia actual: acompaña a su sobrina embarazada.,embarazo_sin_info_13,entrenamiento
+SINT-0043,embarazo,cumple,Consulta de rutina: el equipo obstétrico confirma la gestación actual.,embarazo_cumple_09,entrenamiento
+SINT-0246,embarazo,sin_info,El resultado de la prueba de embarazo es ilegible.,embarazo_sin_info_10,entrenamiento
+SINT-0577,insulina,sin_info,Seguimiento: se entregó material educativo sobre insulina.,insulina_sin_info_16,entrenamiento
+SINT-0555,insulina,sin_info,Anamnesis: su sobrina utiliza insulina degludec.,insulina_sin_info_11,validacion
+SINT-0518,insulina,sin_info,Consulta ambulatoria: el listado antiguo menciona insulina lispro sin informar si continúa.,insulina_sin_info_04,entrenamiento
+SINT-0459,insulina,no_cumple,Historia actual: usó insulina durante un ingreso previo y ahora no la recibe.,insulina_no_cumple_12,entrenamiento
+SINT-0476,insulina,no_cumple,Tiene una receta de insulina que nunca comenzó a usar.,insulina_no_cumple_16,entrenamiento
+SINT-0478,insulina,no_cumple,Registro clínico: tiene una receta de insulina que nunca comenzó a usar.,insulina_no_cumple_16,entrenamiento
+SINT-0194,embarazo,no_cumple,Control de seguimiento: se descartó un nuevo embarazo tras el parto previo.,embarazo_no_cumple_19,entrenamiento
+SINT-0464,insulina,no_cumple,Entrevista clínica: finalizó la insulinoterapia temporal y sigue sin insulina.,insulina_no_cumple_13,entrenamiento
+SINT-0171,embarazo,no_cumple,Se corrigió el registro y se confirmó que no cursa embarazo.,embarazo_no_cumple_15,entrenamiento
+SINT-0253,embarazo,sin_info,Consulta de rutina: su prima está embarazada.,embarazo_sin_info_11,entrenamiento
+SINT-0166,embarazo,no_cumple,Su hermana está embarazada y la paciente niega embarazo propio.,embarazo_no_cumple_14,validacion
+SINT-0093,embarazo,cumple,Revisión de antecedentes: se revisa el informe que confirma que sigue embarazada.,embarazo_cumple_19,entrenamiento
+SINT-0181,embarazo,no_cumple,El test anterior era dudoso y hoy se descartó la gestación.,embarazo_no_cumple_17,entrenamiento
+SINT-0480,insulina,no_cumple,Evolución: tiene una receta de insulina que nunca comenzó a usar.,insulina_no_cumple_16,entrenamiento
+SINT-0560,insulina,sin_info,Consulta de rutina: el paciente ayuda a su sobrina a administrarse insulina.,insulina_sin_info_12,entrenamiento
+SINT-0145,embarazo,no_cumple,Revisión de antecedentes: la evaluación concluye que no hay embarazo vigente.,embarazo_no_cumple_09,entrenamiento
+SINT-0219,embarazo,sin_info,Registro clínico: prueba de embarazo con resultado indeterminado.,embarazo_sin_info_04,entrenamiento
+SINT-0356,insulina,cumple,Antes solo tomaba metformina y ahora también usa insulina.,insulina_cumple_12,entrenamiento
+SINT-0463,insulina,no_cumple,Control de seguimiento: finalizó la insulinoterapia temporal y sigue sin insulina.,insulina_no_cumple_13,entrenamiento
+SINT-0540,insulina,sin_info,Evolución: no se preguntó por uso de insulina.,insulina_sin_info_08,entrenamiento
+SINT-0220,embarazo,sin_info,Evaluación clínica: prueba de embarazo con resultado indeterminado.,embarazo_sin_info_04,entrenamiento
+SINT-0124,embarazo,no_cumple,Evaluación clínica: confirma que actualmente no está embarazada.,embarazo_no_cumple_05,entrenamiento
+SINT-0150,embarazo,no_cumple,Control de hoy: sin embarazo actual según la revisión obstétrica.,embarazo_no_cumple_10,entrenamiento
+SINT-0467,insulina,no_cumple,Consulta de rutina: la insulina aparece por error en la ficha y el paciente confirma que no la usa.,insulina_no_cumple_14,entrenamiento
+SINT-0424,insulina,no_cumple,Seguimiento: la medicación actual no incluye insulina.,insulina_no_cumple_05,entrenamiento
+SINT-0497,insulina,no_cumple,Control de hoy: no usa insulina basal ni rápida ni otra presentación de insulina.,insulina_no_cumple_20,validacion
+SINT-0326,insulina,cumple,La medicación en uso incluye insulina glargina.,insulina_cumple_06,validacion
+SINT-0112,embarazo,no_cumple,Historia actual: no cursa una gestación en este momento.,embarazo_no_cumple_03,entrenamiento
+SINT-0455,insulina,no_cumple,Historia actual: suspendió la insulina hace 6 años y no la ha vuelto a usar.,insulina_no_cumple_11,validacion
+SINT-0139,embarazo,no_cumple,Consulta de rutina: se revisó el estudio y se descartó gestación en curso.,embarazo_no_cumple_08,entrenamiento
+SINT-0214,embarazo,sin_info,Historia actual: no se ha podido confirmar ni descartar la gestación.,embarazo_sin_info_03,validacion
+SINT-0561,insulina,sin_info,Refiere antecedentes de insulinoterapia en su hermana.,insulina_sin_info_13,validacion
+SINT-0311,insulina,cumple,Se administra insulina glargina en su domicilio.,insulina_cumple_03,entrenamiento
+SINT-0369,insulina,cumple,Control de hoy: sin problemas con la insulina que utiliza a diario.,insulina_cumple_14,entrenamiento
+SINT-0284,embarazo,sin_info,Anamnesis: se conversó sobre un eventual embarazo futuro.,embarazo_sin_info_17,entrenamiento
+SINT-0208,embarazo,sin_info,Seguimiento: se solicita test de embarazo por retraso menstrual.,embarazo_sin_info_02,entrenamiento
+SINT-0359,insulina,cumple,Anamnesis: antes solo tomaba metformina y ahora también usa insulina.,insulina_cumple_12,entrenamiento
+SINT-0101,embarazo,no_cumple,La paciente niega estar embarazada en la actualidad.,embarazo_no_cumple_01,entrenamiento
+SINT-0358,insulina,cumple,Historia actual: antes solo tomaba metformina y ahora también usa insulina.,insulina_cumple_12,entrenamiento
+SINT-0015,embarazo,cumple,Anamnesis: paciente embarazada de 30 semanas en seguimiento.,embarazo_cumple_03,entrenamiento
+SINT-0559,insulina,sin_info,Revisión de antecedentes: el paciente ayuda a su hija a administrarse insulina.,insulina_sin_info_12,entrenamiento
+SINT-0533,insulina,sin_info,Control de seguimiento: el campo de insulinoterapia no tiene datos.,insulina_sin_info_07,entrenamiento
+SINT-0263,embarazo,sin_info,Anamnesis: acompaña a su prima embarazada.,embarazo_sin_info_13,entrenamiento
+SINT-0373,insulina,cumple,Registro clínico: niega haber suspendido la insulina y confirma que la sigue usando.,insulina_cumple_15,entrenamiento
+SINT-0489,insulina,no_cumple,Anamnesis: antes se aplicaba insulina pero actualmente no usa ninguna.,insulina_no_cumple_18,entrenamiento
+SINT-0201,embarazo,sin_info,Pendiente el resultado de la prueba de embarazo.,embarazo_sin_info_01,entrenamiento
+SINT-0431,insulina,no_cumple,Por ahora no se administra insulina de ningún tipo.,insulina_no_cumple_07,entrenamiento
+SINT-0031,embarazo,cumple,Se verifica que el embarazo sigue en curso.,embarazo_cumple_07,entrenamiento
+SINT-0234,embarazo,sin_info,Anamnesis: la paciente no sabe si está embarazada.,embarazo_sin_info_07,entrenamiento
+SINT-0597,insulina,sin_info,Control de hoy: hay versiones discordantes sobre si continúa con la insulinoterapia.,insulina_sin_info_20,entrenamiento
+SINT-0519,insulina,sin_info,Anamnesis: el listado antiguo menciona insulina basal sin informar si continúa.,insulina_sin_info_04,entrenamiento
+SINT-0042,embarazo,cumple,Evolución: el equipo obstétrico confirma la gestación actual.,embarazo_cumple_09,entrenamiento
+SINT-0590,insulina,sin_info,Control de hoy: la insulina figura como posible opción si cambia el tratamiento.,insulina_sin_info_18,entrenamiento
+SINT-0472,insulina,no_cumple,Entrevista clínica: se propuso iniciar insulina pero aún no la ha utilizado.,insulina_no_cumple_15,entrenamiento
+SINT-0184,embarazo,no_cumple,Consulta de rutina: el test anterior era dudoso y hoy se descartó la gestación.,embarazo_no_cumple_17,entrenamiento
+SINT-0085,embarazo,cumple,Control de seguimiento: antecedente de embarazo previo y nueva gestación confirmada.,embarazo_cumple_17,entrenamiento
+SINT-0488,insulina,no_cumple,Consulta de rutina: antes se aplicaba insulina pero actualmente no usa ninguna.,insulina_no_cumple_18,entrenamiento
+SINT-0582,insulina,sin_info,Evaluación clínica: pregunta cómo se almacena la insulina.,insulina_sin_info_17,entrenamiento
+SINT-0454,insulina,no_cumple,Seguimiento: suspendió la insulina hace 5 años y no la ha vuelto a usar.,insulina_no_cumple_11,validacion
+SINT-0522,insulina,sin_info,Evolución: se desconoce si el paciente utiliza insulina NPH.,insulina_sin_info_05,entrenamiento
+SINT-0599,insulina,sin_info,Historia actual: hay versiones discordantes sobre si continúa con la insulinoterapia.,insulina_sin_info_20,entrenamiento
+SINT-0210,embarazo,sin_info,Registro clínico: se solicita test de embarazo por retraso menstrual.,embarazo_sin_info_02,entrenamiento
+SINT-0097,embarazo,cumple,Registro clínico: acude embarazada a su control habitual.,embarazo_cumple_20,entrenamiento
+SINT-0077,embarazo,cumple,Revisión de antecedentes: tras una prueba inicial dudosa se confirmó el embarazo en curso.,embarazo_cumple_16,entrenamiento
+SINT-0238,embarazo,sin_info,Evolución: el campo de gestación quedó sin completar.,embarazo_sin_info_08,entrenamiento
+SINT-0052,embarazo,cumple,Revisión de antecedentes: sin complicaciones durante el embarazo en curso.,embarazo_cumple_11,validacion
+SINT-0248,embarazo,sin_info,Registro clínico: el resultado de la prueba de embarazo es ilegible.,embarazo_sin_info_10,entrenamiento
+SINT-0207,embarazo,sin_info,Anamnesis: se solicita test de embarazo por retraso menstrual.,embarazo_sin_info_02,entrenamiento
+SINT-0270,embarazo,sin_info,Revisión de antecedentes: antecedente de embarazo hace 6 años sin actualización posterior.,embarazo_sin_info_14,entrenamiento
+SINT-0013,embarazo,cumple,Consulta de rutina: paciente embarazada de 17 semanas en seguimiento.,embarazo_cumple_03,entrenamiento
+SINT-0539,insulina,sin_info,Anamnesis: no se preguntó por uso de insulina.,insulina_sin_info_08,entrenamiento
+SINT-0328,insulina,cumple,Consulta ambulatoria: la medicación en uso incluye insulina lispro.,insulina_cumple_06,validacion
+SINT-0425,insulina,no_cumple,Control de seguimiento: la medicación actual no incluye insulina.,insulina_no_cumple_05,entrenamiento
+SINT-0316,insulina,cumple,El paciente confirma que utiliza insulina glargina.,insulina_cumple_04,entrenamiento
+SINT-0374,insulina,cumple,Evolución: niega haber suspendido la insulina y confirma que la sigue usando.,insulina_cumple_15,entrenamiento
+SINT-0051,embarazo,cumple,Sin complicaciones durante el embarazo en curso.,embarazo_cumple_11,validacion
+SINT-0180,embarazo,no_cumple,Registro clínico: tras la sospecha inicial se descartó el embarazo.,embarazo_no_cumple_16,entrenamiento
+SINT-0578,insulina,sin_info,Historia actual: se entregó material educativo sobre insulina.,insulina_sin_info_16,entrenamiento
+SINT-0516,insulina,sin_info,El listado antiguo menciona insulina glargina sin informar si continúa.,insulina_sin_info_04,entrenamiento
+SINT-0441,insulina,no_cumple,Actualmente utiliza solo fármacos orales y niega uso de insulina.,insulina_no_cumple_09,entrenamiento
+SINT-0508,insulina,sin_info,Entrevista clínica: se discutió la posibilidad de indicar insulina lispro.,insulina_sin_info_02,entrenamiento
+SINT-0114,embarazo,no_cumple,Control de hoy: no cursa una gestación en este momento.,embarazo_no_cumple_03,entrenamiento
+SINT-0025,embarazo,cumple,Evaluación clínica: gestación única de 30 semanas con controles vigentes.,embarazo_cumple_05,validacion
+SINT-0033,embarazo,cumple,Consulta de rutina: se verifica que el embarazo sigue en curso.,embarazo_cumple_07,entrenamiento
+SINT-0565,insulina,sin_info,Registro clínico: refiere antecedentes de insulinoterapia en su sobrina.,insulina_sin_info_13,validacion
+SINT-0262,embarazo,sin_info,Control de hoy: acompaña a su madre embarazada.,embarazo_sin_info_13,entrenamiento
+SINT-0543,insulina,sin_info,Evaluación clínica: uso de insulina pendiente de conciliación.,insulina_sin_info_09,entrenamiento
+SINT-0361,insulina,cumple,La insulinoterapia se inició hace 2 años y se mantiene.,insulina_cumple_13,validacion
+SINT-0119,embarazo,no_cumple,Seguimiento: el informe obstétrico descarta embarazo actual.,embarazo_no_cumple_04,entrenamiento
+SINT-0223,embarazo,sin_info,Control de hoy: posible embarazo aún en estudio.,embarazo_sin_info_05,entrenamiento
+SINT-0512,insulina,sin_info,Consulta ambulatoria: existe una receta de insulina NPH sin confirmación de uso.,insulina_sin_info_03,entrenamiento
+SINT-0448,insulina,no_cumple,Entrevista clínica: el paciente refiere que sigue sin utilizar insulina.,insulina_no_cumple_10,entrenamiento
+SINT-0433,insulina,no_cumple,Control de seguimiento: por ahora no se administra insulina de ningún tipo.,insulina_no_cumple_07,entrenamiento
+SINT-0379,insulina,cumple,Entrevista clínica: se planteó retirar la insulina pero todavía la utiliza.,insulina_cumple_16,entrenamiento
+SINT-0585,insulina,sin_info,Revisión de antecedentes: pregunta cómo se almacena la insulina.,insulina_sin_info_17,entrenamiento
+SINT-0481,insulina,no_cumple,La insulina es de su hermana y el paciente niega utilizarla.,insulina_no_cumple_17,entrenamiento
+SINT-0546,insulina,sin_info,El paciente no recuerda si su tratamiento incluye insulina.,insulina_sin_info_10,validacion
+SINT-0310,insulina,cumple,Control de hoy: recibe insulina degludec como parte del tratamiento vigente.,insulina_cumple_02,entrenamiento
+SINT-0010,embarazo,cumple,Entrevista clínica: cursa la semana 30 de gestación.,embarazo_cumple_02,entrenamiento
+SINT-0038,embarazo,cumple,Evaluación clínica: la paciente confirma que está embarazada.,embarazo_cumple_08,entrenamiento
+SINT-0003,embarazo,cumple,Consulta ambulatoria: se confirma embarazo de 17 semanas por ecografía.,embarazo_cumple_01,validacion
+SINT-0529,insulina,sin_info,Consulta ambulatoria: no se pudo verificar el uso actual de insulina.,insulina_sin_info_06,validacion
+SINT-0513,insulina,sin_info,Control de seguimiento: existe una receta de insulina lispro sin confirmación de uso.,insulina_sin_info_03,entrenamiento
+SINT-0395,insulina,cumple,Control de seguimiento: tras un periodo sin insulina volvió a usarla y la mantiene actualmente.,insulina_cumple_19,entrenamiento
+SINT-0491,insulina,no_cumple,Se descartó iniciar insulina y continúa sin utilizarla.,insulina_no_cumple_19,validacion
+SINT-0069,embarazo,cumple,Consulta ambulatoria: la ausencia de síntomas no cambia el diagnóstico confirmado de embarazo.,embarazo_cumple_14,entrenamiento
+SINT-0007,embarazo,cumple,Control de seguimiento: cursa la semana 12 de gestación.,embarazo_cumple_02,entrenamiento
+SINT-0504,insulina,sin_info,Registro clínico: se evalúa iniciar insulina basal en un próximo control.,insulina_sin_info_01,entrenamiento
+SINT-0159,embarazo,no_cumple,Control de seguimiento: tuvo un embarazo hace años y hoy niega estar embarazada.,embarazo_no_cumple_12,entrenamiento
+SINT-0495,insulina,no_cumple,Control de hoy: se descartó iniciar insulina y continúa sin utilizarla.,insulina_no_cumple_19,validacion
+SINT-0520,insulina,sin_info,Historia actual: el listado antiguo menciona insulina degludec sin informar si continúa.,insulina_sin_info_04,entrenamiento
+SINT-0412,insulina,no_cumple,Evaluación clínica: sin insulinoterapia en el esquema vigente.,insulina_no_cumple_03,entrenamiento
+SINT-0023,embarazo,cumple,Entrevista clínica: gestación única de 17 semanas con controles vigentes.,embarazo_cumple_05,validacion
+SINT-0388,insulina,cumple,Control de hoy: suspendió la metformina y sigue usando insulina.,insulina_cumple_18,entrenamiento
+SINT-0471,insulina,no_cumple,Se propuso iniciar insulina pero aún no la ha utilizado.,insulina_no_cumple_15,entrenamiento
+SINT-0179,embarazo,no_cumple,Entrevista clínica: tras la sospecha inicial se descartó el embarazo.,embarazo_no_cumple_16,entrenamiento
+SINT-0465,insulina,no_cumple,Historia actual: finalizó la insulinoterapia temporal y sigue sin insulina.,insulina_no_cumple_13,entrenamiento
+SINT-0005,embarazo,cumple,Entrevista clínica: se confirma embarazo de 30 semanas por ecografía.,embarazo_cumple_01,validacion
+SINT-0059,embarazo,cumple,Evaluación clínica: niega molestias y confirma embarazo actual.,embarazo_cumple_12,entrenamiento
+SINT-0302,insulina,cumple,Control de seguimiento: usa insulina NPH todos los días.,insulina_cumple_01,entrenamiento
+SINT-0061,embarazo,cumple,No refiere sangrado durante la gestación en curso.,embarazo_cumple_13,validacion
+SINT-0364,insulina,cumple,Entrevista clínica: la insulinoterapia se inició hace 5 años y se mantiene.,insulina_cumple_13,validacion
+SINT-0314,insulina,cumple,Control de hoy: se administra insulina basal en su domicilio.,insulina_cumple_03,entrenamiento
+SINT-0586,insulina,sin_info,La insulina figura como posible opción si cambia el tratamiento.,insulina_sin_info_18,entrenamiento
+SINT-0068,embarazo,cumple,Registro clínico: la ausencia de síntomas no cambia el diagnóstico confirmado de embarazo.,embarazo_cumple_14,entrenamiento
+SINT-0205,embarazo,sin_info,Control de seguimiento: pendiente el resultado de la prueba de embarazo.,embarazo_sin_info_01,entrenamiento
+SINT-0164,embarazo,no_cumple,Control de hoy: desea un embarazo futuro pero actualmente no está embarazada.,embarazo_no_cumple_13,entrenamiento
+SINT-0120,embarazo,no_cumple,Consulta ambulatoria: el informe obstétrico descarta embarazo actual.,embarazo_no_cumple_04,entrenamiento
+SINT-0212,embarazo,sin_info,Consulta de rutina: no se ha podido confirmar ni descartar la gestación.,embarazo_sin_info_03,validacion
+SINT-0168,embarazo,no_cumple,Control de hoy: su hermana está embarazada y la paciente niega embarazo propio.,embarazo_no_cumple_14,validacion
+SINT-0363,insulina,cumple,Control de hoy: la insulinoterapia se inició hace 4 años y se mantiene.,insulina_cumple_13,validacion
+SINT-0006,embarazo,cumple,Cursa la semana 9 de gestación.,embarazo_cumple_02,entrenamiento
+SINT-0509,insulina,sin_info,Consulta de rutina: se discutió la posibilidad de indicar insulina basal.,insulina_sin_info_02,entrenamiento
+SINT-0199,embarazo,no_cumple,Consulta de rutina: la paciente aclara que el embarazo corresponde a una familiar y niega estar embarazada.,embarazo_no_cumple_20,validacion
+SINT-0056,embarazo,cumple,Niega molestias y confirma embarazo actual.,embarazo_cumple_12,entrenamiento
+SINT-0327,insulina,cumple,Entrevista clínica: la medicación en uso incluye insulina NPH.,insulina_cumple_06,validacion
+SINT-0190,embarazo,no_cumple,Revisión de antecedentes: no está embarazada pese al retraso referido.,embarazo_no_cumple_18,entrenamiento
+SINT-0237,embarazo,sin_info,Consulta ambulatoria: el campo de gestación quedó sin completar.,embarazo_sin_info_08,entrenamiento
+SINT-0469,insulina,no_cumple,Registro clínico: la insulina aparece por error en la ficha y el paciente confirma que no la usa.,insulina_no_cumple_14,entrenamiento
+SINT-0434,insulina,no_cumple,Consulta ambulatoria: por ahora no se administra insulina de ningún tipo.,insulina_no_cumple_07,entrenamiento
+SINT-0142,embarazo,no_cumple,Registro clínico: la evaluación concluye que no hay embarazo vigente.,embarazo_no_cumple_09,entrenamiento
+SINT-0376,insulina,cumple,Se planteó retirar la insulina pero todavía la utiliza.,insulina_cumple_16,entrenamiento
+SINT-0350,insulina,cumple,Anamnesis: el registro de administración de hoy confirma el uso de insulina degludec.,insulina_cumple_10,validacion
+SINT-0322,insulina,cumple,Evolución: mantiene el tratamiento con insulina NPH sin interrupciones.,insulina_cumple_05,entrenamiento
+SINT-0280,embarazo,sin_info,Revisión de antecedentes: está planificando un embarazo para el próximo año.,embarazo_sin_info_16,entrenamiento
+SINT-0090,embarazo,cumple,Control de seguimiento: se descartó una falsa alarma y se confirmó la gestación actual.,embarazo_cumple_18,entrenamiento
+SINT-0080,embarazo,cumple,Anamnesis: tras una prueba inicial dudosa se confirmó el embarazo en curso.,embarazo_cumple_16,entrenamiento
+SINT-0211,embarazo,sin_info,No se ha podido confirmar ni descartar la gestación.,embarazo_sin_info_03,validacion
+SINT-0593,insulina,sin_info,Consulta ambulatoria: una fuente indica uso de insulina y otra lo niega sin aclaración posterior.,insulina_sin_info_19,entrenamiento
+SINT-0161,embarazo,no_cumple,Desea un embarazo futuro pero actualmente no está embarazada.,embarazo_no_cumple_13,entrenamiento
+SINT-0037,embarazo,cumple,Control de hoy: la paciente confirma que está embarazada.,embarazo_cumple_08,entrenamiento
+SINT-0141,embarazo,no_cumple,La evaluación concluye que no hay embarazo vigente.,embarazo_no_cumple_09,entrenamiento
+SINT-0362,insulina,cumple,Control de seguimiento: la insulinoterapia se inició hace 3 años y se mantiene.,insulina_cumple_13,validacion
+SINT-0062,embarazo,cumple,Revisión de antecedentes: no refiere sangrado durante la gestación en curso.,embarazo_cumple_13,validacion
+SINT-0330,insulina,cumple,Control de seguimiento: la medicación en uso incluye insulina degludec.,insulina_cumple_06,validacion
+SINT-0298,embarazo,sin_info,Seguimiento: se desconoce si la gestación consignada en el informe anterior continúa.,embarazo_sin_info_20,entrenamiento
+SINT-0387,insulina,cumple,Evolución: suspendió la metformina y sigue usando insulina.,insulina_cumple_18,entrenamiento
+SINT-0308,insulina,cumple,Seguimiento: recibe insulina lispro como parte del tratamiento vigente.,insulina_cumple_02,entrenamiento
+SINT-0133,embarazo,no_cumple,Control de hoy: el resultado actualizado del test de embarazo es negativo.,embarazo_no_cumple_07,validacion
+SINT-0490,insulina,no_cumple,Control de hoy: antes se aplicaba insulina pero actualmente no usa ninguna.,insulina_no_cumple_18,entrenamiento
+SINT-0127,embarazo,no_cumple,Historia actual: prueba de embarazo negativa en el control de hoy.,embarazo_no_cumple_06,entrenamiento
+SINT-0174,embarazo,no_cumple,Anamnesis: se corrigió el registro y se confirmó que no cursa embarazo.,embarazo_no_cumple_15,entrenamiento
+SINT-0102,embarazo,no_cumple,Historia actual: la paciente niega estar embarazada en la actualidad.,embarazo_no_cumple_01,entrenamiento
+SINT-0055,embarazo,cumple,Control de hoy: sin complicaciones durante el embarazo en curso.,embarazo_cumple_11,validacion
+SINT-0029,embarazo,cumple,Seguimiento: refiere estar embarazada y mantiene controles prenatales.,embarazo_cumple_06,entrenamiento
+SINT-0392,insulina,cumple,Revisión de antecedentes: tras un periodo sin insulina volvió a usarla y la mantiene actualmente.,insulina_cumple_19,entrenamiento
+SINT-0528,insulina,sin_info,Consulta de rutina: no se pudo verificar el uso actual de insulina.,insulina_sin_info_06,validacion
+SINT-0400,insulina,cumple,Revisión de antecedentes: el paciente y su familiar confirman el uso actual de insulina.,insulina_cumple_20,entrenamiento
+SINT-0202,embarazo,sin_info,Historia actual: pendiente el resultado de la prueba de embarazo.,embarazo_sin_info_01,entrenamiento
+SINT-0100,embarazo,cumple,Revisión de antecedentes: acude embarazada a su control habitual.,embarazo_cumple_20,entrenamiento
+SINT-0187,embarazo,no_cumple,Anamnesis: no está embarazada pese al retraso referido.,embarazo_no_cumple_18,entrenamiento
+SINT-0570,insulina,sin_info,Revisión de antecedentes: se registró uso de insulina hace 6 años sin datos actuales.,insulina_sin_info_14,entrenamiento
+SINT-0272,embarazo,sin_info,Anamnesis: el último test de embarazo se realizó hace 3 años.,embarazo_sin_info_15,entrenamiento
+SINT-0143,embarazo,no_cumple,Control de seguimiento: la evaluación concluye que no hay embarazo vigente.,embarazo_no_cumple_09,entrenamiento
+SINT-0553,insulina,sin_info,Evolución: su prima utiliza insulina lispro.,insulina_sin_info_11,validacion
+SINT-0397,insulina,cumple,Control de hoy: el paciente y su familiar confirman el uso actual de insulina.,insulina_cumple_20,entrenamiento
+SINT-0405,insulina,no_cumple,Anamnesis: niega utilizar insulina en la actualidad.,insulina_no_cumple_01,entrenamiento
+SINT-0422,insulina,no_cumple,Evaluación clínica: la medicación actual no incluye insulina.,insulina_no_cumple_05,entrenamiento
+SINT-0273,embarazo,sin_info,Historia actual: el último test de embarazo se realizó hace 4 años.,embarazo_sin_info_15,entrenamiento
+SINT-0438,insulina,no_cumple,Entrevista clínica: la revisión de medicamentos confirma ausencia de insulina.,insulina_no_cumple_08,entrenamiento
+SINT-0239,embarazo,sin_info,Evaluación clínica: el campo de gestación quedó sin completar.,embarazo_sin_info_08,entrenamiento
+SINT-0588,insulina,sin_info,Seguimiento: la insulina figura como posible opción si cambia el tratamiento.,insulina_sin_info_18,entrenamiento
+SINT-0076,embarazo,cumple,Tras una prueba inicial dudosa se confirmó el embarazo en curso.,embarazo_cumple_16,entrenamiento
+SINT-0347,insulina,cumple,Control de hoy: el registro de administración de hoy confirma el uso de insulina NPH.,insulina_cumple_10,validacion
+SINT-0344,insulina,cumple,Registro clínico: refiere que sigue con insulina basal.,insulina_cumple_09,validacion
+SINT-0176,embarazo,no_cumple,Tras la sospecha inicial se descartó el embarazo.,embarazo_no_cumple_16,entrenamiento
+SINT-0103,embarazo,no_cumple,Seguimiento: la paciente niega estar embarazada en la actualidad.,embarazo_no_cumple_01,entrenamiento
+SINT-0071,embarazo,cumple,Sin antecedentes de pérdidas y con embarazo actual confirmado.,embarazo_cumple_15,entrenamiento
+SINT-0381,insulina,cumple,Recibe insulina basal y niega uso de insulina rápida.,insulina_cumple_17,entrenamiento
+SINT-0287,embarazo,sin_info,Consulta de rutina: recibió información sobre controles en caso de embarazo.,embarazo_sin_info_18,validacion
+SINT-0014,embarazo,cumple,Control de seguimiento: paciente embarazada de 23 semanas en seguimiento.,embarazo_cumple_03,entrenamiento
+SINT-0046,embarazo,cumple,Consta embarazo activo en el registro de hoy.,embarazo_cumple_10,entrenamiento
+SINT-0277,embarazo,sin_info,Consulta ambulatoria: está planificando un embarazo para el próximo año.,embarazo_sin_info_16,entrenamiento
+SINT-0264,embarazo,sin_info,Entrevista clínica: acompaña a su hija embarazada.,embarazo_sin_info_13,entrenamiento
+SINT-0331,insulina,cumple,Continúa aplicándose insulina glargina según lo registrado hoy.,insulina_cumple_07,entrenamiento
+SINT-0321,insulina,cumple,Mantiene el tratamiento con insulina glargina sin interrupciones.,insulina_cumple_05,entrenamiento
+SINT-0324,insulina,cumple,Evaluación clínica: mantiene el tratamiento con insulina basal sin interrupciones.,insulina_cumple_05,entrenamiento
+SINT-0148,embarazo,no_cumple,Entrevista clínica: sin embarazo actual según la revisión obstétrica.,embarazo_no_cumple_10,entrenamiento
+SINT-0483,insulina,no_cumple,Seguimiento: la insulina es de su prima y el paciente niega utilizarla.,insulina_no_cumple_17,entrenamiento
+SINT-0541,insulina,sin_info,Uso de insulina pendiente de conciliación.,insulina_sin_info_09,entrenamiento
+SINT-0318,insulina,cumple,Control de hoy: el paciente confirma que utiliza insulina lispro.,insulina_cumple_04,entrenamiento
+SINT-0028,embarazo,cumple,Evaluación clínica: refiere estar embarazada y mantiene controles prenatales.,embarazo_cumple_06,entrenamiento
+SINT-0557,insulina,sin_info,Evolución: el paciente ayuda a su madre a administrarse insulina.,insulina_sin_info_12,entrenamiento
+SINT-0402,insulina,no_cumple,Consulta ambulatoria: niega utilizar insulina en la actualidad.,insulina_no_cumple_01,entrenamiento
+SINT-0292,embarazo,sin_info,Anamnesis: hay informes contradictorios sobre la existencia de embarazo actual.,embarazo_sin_info_19,entrenamiento
+SINT-0034,embarazo,cumple,Control de hoy: se verifica que el embarazo sigue en curso.,embarazo_cumple_07,entrenamiento
+SINT-0547,insulina,sin_info,Evaluación clínica: el paciente no recuerda si su tratamiento incluye insulina.,insulina_sin_info_10,validacion
+SINT-0275,embarazo,sin_info,Seguimiento: el último test de embarazo se realizó hace 6 años.,embarazo_sin_info_15,entrenamiento
+SINT-0242,embarazo,sin_info,Entrevista clínica: no se preguntó por embarazo en la consulta.,embarazo_sin_info_09,entrenamiento
+SINT-0341,insulina,cumple,Refiere que sigue con insulina glargina.,insulina_cumple_09,validacion
+SINT-0479,insulina,no_cumple,Entrevista clínica: tiene una receta de insulina que nunca comenzó a usar.,insulina_no_cumple_16,entrenamiento
+SINT-0515,insulina,sin_info,Control de hoy: existe una receta de insulina degludec sin confirmación de uso.,insulina_sin_info_03,entrenamiento
+SINT-0458,insulina,no_cumple,Evaluación clínica: usó insulina durante un ingreso previo y ahora no la recibe.,insulina_no_cumple_12,entrenamiento
+SINT-0177,embarazo,no_cumple,Evolución: tras la sospecha inicial se descartó el embarazo.,embarazo_no_cumple_16,entrenamiento
+SINT-0600,insulina,sin_info,Consulta ambulatoria: hay versiones discordantes sobre si continúa con la insulinoterapia.,insulina_sin_info_20,entrenamiento
